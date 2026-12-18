@@ -1,0 +1,8 @@
+{
+  "name": "Imena Supply — Kigali Hospitality & Commercial Supply",
+  "description": "Kigali-based wholesale and direct product supplier serving households, restaurants, and leading hotels across Rwanda with tableware, linens, kitchenware, and commercial essentials.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
